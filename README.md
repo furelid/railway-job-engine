@@ -2,7 +2,7 @@
 
 Production-ready background job processing with BullMQ, Redis, and Postgres.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/template/job-engine)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/maRSMJ?referralCode=zQBXR3&utm_medium=integration&utm_source=template&utm_campaign=generic)
 
 ## What's included
 
